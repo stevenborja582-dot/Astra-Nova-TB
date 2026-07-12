@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Astra Nova — Explora el Universo</title>
+  <meta name="description" content="Astra Nova: un viaje educativo por el sistema solar, la exploración espacial y las maravillas del universo." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <canvas id="starfield"></canvas>
+
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="#hero" class="logo">Astra<span>Nova</span></a>
+      <ul class="nav-links">
+        <li><a href="#sistema-solar">Sistema Solar</a></li>
+        <li><a href="#exploracion">Exploración</a></li>
+        <li><a href="#curiosidades">Curiosidades</a></li>
+        <li><a href="#glosario">Glosario</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <h1>ASTRA <span>NOVA</span></h1>
+        <p class="tagline">Un viaje educativo por el cosmos: planetas, misiones y misterios del universo.</p>
+        <a href="#sistema-solar" class="cta-button">Comenzar el viaje ↓</a>
+      </div>
+    </section>
+
+    <section id="sistema-solar" class="section">
+      <h2>El Sistema Solar</h2>
+      <p class="section-intro">Ocho planetas orbitan alrededor del Sol, cada uno con su propia historia.</p>
+      <div class="planet-grid" id="planetGrid"></div>
+    </section>
+
+    <section id="exploracion" class="section alt-bg">
+      <h2>Exploración Espacial</h2>
+      <p class="section-intro">Hitos que marcaron la historia de la humanidad más allá de la Tierra.</p>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section id="curiosidades" class="section">
+      <h2>Curiosidades del Universo</h2>
+      <div class="facts-grid" id="factsGrid"></div>
+    </section>
+
+    <section id="glosario" class="section alt-bg">
+      <h2>Glosario Astronómico</h2>
+      <div class="glossary" id="glossary"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Astra Nova — Proyecto educativo de divulgación espacial.</p>
+  </footer>
+
+  <script src="js/starfield.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
